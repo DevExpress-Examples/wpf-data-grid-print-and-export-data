@@ -22,7 +22,7 @@ This example shows how to preview, print, and export the [GridControl](https://d
 ## Documentation
 
 * [Printing and Exporting](https://docs.devexpress.com/WPF/117296/controls-and-libraries/data-grid/printing-and-exporting)
-* [ShowPrintPreview](https://docs.devexpress.com/WPF/DevExpress.Xpf.Grid.DataViewBase.ShowPrintPreview(System.Windows.FrameworkElement))
+* [ShowPrintPreviewDialog](https://docs.devexpress.com/WPF/DevExpress.Xpf.Grid.DataViewBase.ShowPrintPreviewDialog(System.Windows.Window))
 * [ExportToHtml](https://docs.devexpress.com/WPF/DevExpress.Xpf.Grid.DataViewBase.ExportToHtml(System.String))
 * [ExportToImage](https://docs.devexpress.com/WPF/DevExpress.Xpf.Grid.DataViewBase.ExportToImage(System.String))
 * [ExportToMht](https://docs.devexpress.com/WPF/DevExpress.Xpf.Grid.DataViewBase.ExportToMht(System.String))
